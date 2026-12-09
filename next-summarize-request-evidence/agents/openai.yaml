@@ -1,0 +1,14 @@
+interface:
+  display_name: Next 요청서 요약·근거 추출
+  short_description: 업무 요청서를 요약하고 문장별 원문 근거와 확인 사항을 정리
+  default_prompt: Use $next-summarize-request-evidence to summarize the attached request
+    and verify every conclusion against the original text.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
